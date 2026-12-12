@@ -60,7 +60,7 @@
 
 ## 如何控制上下文预算
 
-上下文窗口决定可接收输入的容量，但放得下不代表用得好。无关资料、重复结果和过期指令会增加成本，也可能干扰决策。
+常见自回归模型中，输入与后续生成共同占用上下文长度，输入预算要为生成预留空间，并核对接口各自的输入、输出上限。无关资料、重复结果和过期指令即使放得下，也可能增加成本、干扰决策。
 
 | 方法 | 做法 | 需要保留什么 |
 | --- | --- | --- |
@@ -101,6 +101,7 @@
 
 - [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — 上下文选择、压缩与按需读取。
 - [LangGraph Persistence](https://docs.langchain.com/oss/python/langgraph/persistence) — 状态检查点与长期存储的实现区分。
+- [Transformers Generation](https://huggingface.co/docs/transformers/en/main_classes/text_generation) — 输入长度与生成长度的参数区别。
 
 ## 深度阅读｜[魔方AI空间](../../imgs/魔方AI空间.png)
 
