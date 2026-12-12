@@ -256,8 +256,9 @@ Diffusion → Latent Diffusion → DiT → 文生图 → LoRA / ControlNet
 **核心知识节点**
 
 ```text
-RAG → Agent → 工具调用 → MCP / A2A → Skills → Memory
-→ Context Engineering → Harness → Loop Engineering → Agentic RL → Multi-Agent
+Agent 基础 → 执行循环与任务规划 → 上下文与状态 → 工具调用与 MCP
+→ 检索 / 记忆 / Skills → 运行时与长任务 → 多智能体与 A2A
+→ 评测与可观测性 / 安全与隔离 → 学习与优化
 ```
 
 **板块入口**：[Agent](07_Agent/README.md)
