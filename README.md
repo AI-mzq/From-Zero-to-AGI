@@ -181,8 +181,8 @@ LLM 概念 → Token / Embedding → Transformer → Attention → 位置编码
 **核心知识节点**
 
 ```text
-Diffusion → Latent Diffusion → DiT → 文生图 → LoRA / ControlNet
-→ 图像编辑 → 主体与风格一致性 → 统一生成模型
+图像表示 → 扩散 / 流匹配 / 自回归 → 条件与架构 → 采样与引导
+→ 编辑与可控生成 → 个性化微调 → 数据训练 / 评测 / 推理 → 统一理解与生成
 ```
 
 **板块入口**：[AI 图像生成](04_AI图像生成/README.md)
