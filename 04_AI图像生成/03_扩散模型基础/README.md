@@ -35,7 +35,14 @@ $\bar\alpha_t$ 是累计信号保留系数。时间步越靠近高噪声端，�
 | v 预测 | 估计由信号与噪声构成的特定线性组合 |
 | Score 预测 | 估计当前噪声水平下对数概率密度对输入的梯度 |
 
-这些目标在给定噪声参数化下可相互转换，但训练权重、数值稳定性和误差影响可能不同。不能只换一个输出标签，就假定得到相同训练效果。
+沿用上面的方差保持定义，一种常见的 v 目标是：
+
+```math
+v_t = \sqrt{\bar\alpha_t}\,\epsilon
+    - \sqrt{1-\bar\alpha_t}\,x_0
+```
+
+在给定噪声参数化、相关系数非零时，可以在这些预测之间换算，但训练权重、数值稳定性和误差影响可能不同。不能只换一个输出标签，就假定得到相同训练效果。
 
 扩散中的 v 参数化也不能仅凭名称等同于流匹配的速度场，必须核对各自路径与定义。[调度器配置](https://huggingface.co/docs/diffusers/api/schedulers/ddpm) 需要与训练目标匹配。
 
@@ -78,6 +85,7 @@ LDM 先用编码器把图像压缩成潜变量，再在潜空间学习扩散，�
 - [Score-Based Generative Modeling through Stochastic Differential Equations](https://arxiv.org/abs/2011.13456) — 连续时间与概率流 ODE。
 - [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752) — 潜空间扩散。
 - [Diffusers DDPMScheduler](https://huggingface.co/docs/diffusers/api/schedulers/ddpm) — 预测类型与调度器接口。
+- [Progressive Distillation for Fast Sampling of Diffusion Models](https://arxiv.org/abs/2202.00512) — v 参数化与渐进蒸馏。
 
 ## 深度阅读｜[魔方AI空间](../../imgs/魔方AI空间.png)
 
