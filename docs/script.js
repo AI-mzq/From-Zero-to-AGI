@@ -3,9 +3,9 @@ const siteData = {
     {
       key: "foundation",
       stage: "Stage 01",
-      title: "基础认知",
-      description: "建立 AI、AGI、编程与问题建模的基础视角，形成后续深入学习的共同语言。",
-      link: "https://github.com/AI-mzq/From-Zero-to-AGI/tree/master/01_AGI%E5%85%A5%E9%97%A8%E5%9F%BA%E7%A1%80",
+      title: "AI 通识与基础",
+      description: "从日常问题理解 AI 的工作原理、能力与边界，再按兴趣选择技术方向。",
+      link: "https://github.com/AI-mzq/From-Zero-to-AGI/tree/master/01_AI%E9%80%9A%E8%AF%86%E4%B8%8E%E5%9F%BA%E7%A1%80",
       linkLabel: "查看模块",
       tags: ["AI 入门", "预备知识", "问题意识"]
     },
@@ -14,7 +14,7 @@ const siteData = {
       stage: "Stage 02",
       title: "机器学习",
       description: "从数据、特征、优化与学习范式出发，补足理解大模型之前的统计学习与训练直觉。",
-      link: "https://github.com/AI-mzq/From-Zero-to-AGI/blob/master/README.md",
+      link: "https://github.com/AI-mzq/From-Zero-to-AGI/tree/master/01_AI%E9%80%9A%E8%AF%86%E4%B8%8E%E5%9F%BA%E7%A1%80/06_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80",
       linkLabel: "查看路线",
       tags: ["监督学习", "优化", "训练直觉"]
     },
@@ -22,10 +22,10 @@ const siteData = {
       key: "dl",
       stage: "Stage 03",
       title: "深度学习",
-      description: "通过视觉检测与从零实现模型项目，进入网络结构、训练循环与工程实现层面的真实语境。",
-      link: "https://github.com/AI-mzq/From-Zero-to-AGI/tree/master/01_AGI%E5%85%A5%E9%97%A8%E5%9F%BA%E7%A1%80/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/YOLO%E7%B3%BB%E5%88%97",
+      description: "理解神经网络、前向计算、反向传播与迁移学习，再进入具体模型和实践。",
+      link: "https://github.com/AI-mzq/From-Zero-to-AGI/tree/master/01_AI%E9%80%9A%E8%AF%86%E4%B8%8E%E5%9F%BA%E7%A1%80/07_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80",
       linkLabel: "查看模块",
-      tags: ["YOLO", "PyTorch", "训练循环"]
+      tags: ["神经网络", "反向传播", "迁移学习"]
     },
     {
       key: "llm",

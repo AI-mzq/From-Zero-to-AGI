@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/github/license/AI-mzq/From-Zero-to-AGI?style=flat-square&label=License)](LICENSE)
 [![公众号](https://img.shields.io/badge/公众号-魔方AI空间-07C160?style=flat-square&logo=wechat&logoColor=white)](./docs/imgs/魔方AI空间.png)
 
-[开始学习](02_大语言模型基础/README.md) · [多模态路线](03_多模态大模型基础/README.md) · [项目实战](10_项目实战) · [项目主页](https://ai-mzq.github.io/From-Zero-to-AGI/)
+[开始学习](01_AI通识与基础/README.md) · [多模态路线](03_多模态大模型基础/README.md) · [项目实战](10_项目实战) · [项目主页](https://ai-mzq.github.io/From-Zero-to-AGI/)
 
 如果这个项目对你有帮助，欢迎点亮 **Star**。你的支持是持续更新的重要动力。
 
@@ -42,14 +42,16 @@ AI 技术发展很快，但学习资料往往分散在论文、博客、课程�
 
 ## 🧭 如何使用这个仓库
 
-先通过核心内容地图定位学习方向，再进入对应章节系统学习；每个板块同时提供公众号深度阅读和相关项目实践，帮助你从概念理解走向工程落地。
+初次接触 AI，可从 [AI 通识与基础](01_AI通识与基础/README.md) 开始；已有基础的读者可通过核心内容地图直接选择方向，再按需要阅读深度文章和相关项目。
 
 > [!TIP]
-> 本仓库以大模型及其延伸方向为主。具备 Python 和神经网络基础后，建议从 [大语言模型基础](02_大语言模型基础/README.md) 开始；已经掌握 Transformer，可以直接进入 [多模态大模型基础](03_多模态大模型基础/README.md)、AI 智能体或具身智能方向。
+> 无技术背景可先读 [AI 通识与基础](01_AI通识与基础/README.md) 的前四部分。具备 Python 和神经网络基础后，可以从 [大语言模型基础](02_大语言模型基础/README.md) 开始；已经掌握 Transformer，可以直接进入 [多模态大模型基础](03_多模态大模型基础/README.md)、AI 智能体或具身智能方向。
 
 ## 🛤️ 推荐学习路线
 
-### 主学习路线
+### 技术学习参考路线
+
+以下是知识连接的参考，各方向可以按目标独立进入，必要基础按需补齐。
 
 ```text
 AI 与深度学习基础
@@ -80,7 +82,7 @@ Agent / RAG / MCP
 
 | 板块 | 核心知识 | 状态 | 板块入口 |
 | --- | --- | :---: | --- |
-| 01. AI 入门基础 | Python、机器学习、深度学习、NLP、CV、目标检测 | 持续更新 | [进入板块](01_AGI入门基础) |
+| 01. AI 通识与基础 | AI 认知、工作原理、能力边界、数学与计算、机器学习、深度学习、NLP、CV | 已建立入门内容 | [进入板块](01_AI通识与基础/README.md) |
 | 02. 大语言模型基础 | Token、Embedding、Transformer、Attention、MoE、预训练、微调、RLHF、推理、评测 | 已上线 | [进入板块](02_大语言模型基础/README.md) |
 | 03. 多模态大模型基础 | 视觉编码器、连接器、VLM、统一多模态、视频、音频、多模态训练与评测 | 已上线 | [进入板块](03_多模态大模型基础/README.md) |
 | 04. AI 图像生成 | Diffusion、DiT、LoRA、ControlNet、图像编辑、一致性生成 | 构建中 | [进入板块](04_AI图像生成/README.md) |
@@ -91,21 +93,24 @@ Agent / RAG / MCP
 | 09. 大模型推理与部署 | 推理指标、KV Cache、推理引擎、量化、并行、Serving、GPU 与集群 | 持续更新 | [进入板块](09_大模型推理与部署/README.md) |
 | 10. 项目实战 | Transformer、文生视频、多模态系统、Agent 与具身部署 | 持续更新 | [进入板块](10_项目实战) |
 
-### 🌱 01. AI 入门基础
+### 🌱 01. AI 通识与基础
 
-这一部分建立理解现代 AI 系统所需的共同语言，从编程、神经网络和经典计算机视觉逐步走向生成式 AI。
+这一部分从日常问题解释 AI 是什么、如何工作，以及怎样判断能力与边界。通识阅读不要求代码或公式；数学、机器学习与深度学习可按需要补齐，NLP 和 CV 作为可选分支。
 
 **核心知识节点**
 
 ```text
-Python → 机器学习 → 神经网络 → NLP / CV → Transformer 前置知识
+认识 AI → 工作原理 → 能力与边界 → 技术地图 → 选择兴趣方向
+技术基础按需补齐：数学与计算 → 机器学习 → 深度学习 → NLP / CV
 ```
 
 **板块内容**
 
-- [自然语言处理](01_AGI入门基础/自然语言处理/README.md)
-- [计算机视觉与 YOLO 系列](01_AGI入门基础/计算机视觉/YOLO系列/README.md)
-- [YOLOv1 至 YOLO26 专题](01_AGI入门基础/计算机视觉/YOLO系列)
+- [通识入口与三条阅读路线](01_AI通识与基础/README.md)
+- [AI 技术地图](01_AI通识与基础/04_AI技术地图/README.md)
+- [自然语言处理](01_AI通识与基础/08_自然语言处理/README.md)
+- [计算机视觉入门](01_AI通识与基础/09_计算机视觉/README.md)
+- [YOLOv1 至 YOLO26 专题](01_AI通识与基础/09_计算机视觉/目标检测/YOLO系列)
 
 <details>
 <summary><strong>延伸阅读｜魔方AI空间</strong></summary>
