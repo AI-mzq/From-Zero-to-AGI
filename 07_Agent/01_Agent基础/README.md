@@ -4,7 +4,9 @@
 
 ## 概念地图
 
-![Agent 基础概念关系：环境提供观察，模型参与决策，工具执行行动；Harness 组织执行，自主性约束可自行决定的范围](imgs/basics-map.webp)
+<p align="center">
+  <a href="imgs/basics-map.webp"><img src="imgs/basics-map.webp" alt="Agent 基础概念关系：环境提供观察，模型参与决策，工具执行行动；Harness 组织执行，自主性约束可自行决定的范围" width="680" /></a>
+</p>
 
 ## 概念目录
 

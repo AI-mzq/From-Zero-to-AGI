@@ -8,7 +8,9 @@ Agent Harness 是围绕模型组织上下文、工具、状态和执行控制的
 
 ## 它怎样把任务接下去
 
-![Harness 在两次模型调用之间执行工具、记录进度、补充上下文，并在需要时暂停或恢复](imgs/harness.webp)
+<p align="center">
+  <a href="imgs/harness.webp"><img src="imgs/harness.webp" alt="Harness 在两次模型调用之间执行工具、记录进度、补充上下文，并在需要时暂停或恢复" width="680" /></a>
+</p>
 
 模型根据当前输入提出下一步；Harness 执行工具，把结果与相关资料组织成下一次输入。需要跨会话继续时，还要保存并恢复进度，而非指望模型自动记住过去。
 
