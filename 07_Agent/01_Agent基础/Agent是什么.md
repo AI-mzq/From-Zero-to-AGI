@@ -14,6 +14,8 @@ Agent（智能体）是能够感知环境并采取行动的系统。[参考：AI
   <a href="imgs/agent-loop.gif"><img src="imgs/agent-loop.gif" alt="Agent 搜索后发现缺少原文，改查原始资料，读取证据后交付带出处的结论" width="680" /></a>
 </p>
 
+<p align="center"><sub>图 1：搜索发现证据缺口后，Agent 调整路径、读取原始资料，再交付结论。</sub></p>
+
 **关键在于：中间结果会影响它接下来做什么。** 搜索、阅读和回答由系统串起来，路径中的部分选择交给模型。
 
 ## 模型、Agent、聊天窗口有什么关系

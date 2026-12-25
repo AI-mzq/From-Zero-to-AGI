@@ -8,6 +8,8 @@
   <a href="imgs/basics-map.webp"><img src="imgs/basics-map.webp" alt="Agent 基础概念关系：环境提供观察，模型参与决策，工具执行行动；Harness 组织执行，自主性约束可自行决定的范围" width="680" /></a>
 </p>
 
+<p align="center"><sub>图 1：Agent 基础概念关系：观察进入决策，行动作用于环境，Harness 组织执行过程。</sub></p>
+
 ## 概念目录
 
 | 顺序 | 概念 | 先抓住这一点 |
