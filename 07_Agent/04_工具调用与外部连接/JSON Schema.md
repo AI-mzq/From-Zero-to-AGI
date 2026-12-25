@@ -43,6 +43,7 @@ JSON Schema 是描述 JSON 数据结构与约束的声明式语言，可用于�
 
 ## 关联阅读
 
-[工具描述](工具描述.md) · [Function Calling](Function%20Calling.md) · [工具结果与错误处理](工具结果与错误处理.md)
+- 看参数出现在怎样的调用中：[Function Calling](Function%20Calling.md)。
+- 补齐格式之外的用途与业务条件：[工具描述](工具描述.md)。
 
 [返回工具调用与外部连接](README.md)

@@ -36,6 +36,7 @@ Function Calling 关注模型如何表达调用；MCP 关注应用如何连接�
 
 ## 关联阅读
 
-[Tools、Resources与Prompts](Tools、Resources与Prompts.md) · [Function Calling](Function%20Calling.md) · [API与SDK](API与SDK.md)
+- 区分 Server 可以提供的三类能力：[Tools、Resources与Prompts](Tools、Resources与Prompts.md)。
+- 区分连接协议与模型调用表达：[Function Calling](Function%20Calling.md)。
 
 [返回工具调用与外部连接](README.md)

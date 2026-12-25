@@ -37,6 +37,7 @@ Plan-and-Solve 是先计划再求解的提示方法；Plan-and-Execute 是把计
 
 ## 关联阅读
 
-[ReAct](ReAct.md) · [任务规划](任务规划.md) · [重新规划](重新规划.md)
+- 理解执行器内部的交替决策：[ReAct](ReAct.md)。
+- 看执行反馈怎样修订剩余步骤：[重新规划](重新规划.md)。
 
 [返回执行循环与任务规划](README.md)

@@ -30,6 +30,7 @@ SDK 不会自动补齐授权，也不会消除版本差异、限流或网络错�
 
 ## 关联阅读
 
-[Function Calling](Function%20Calling.md) · [MCP](MCP.md) · [浏览器自动化](浏览器自动化.md)
+- 把已有软件接口封装为模型可请求的能力：[Function Calling](Function%20Calling.md)。
+- 比较结构化接口与网页操作：[浏览器自动化](浏览器自动化.md)。
 
 [返回工具调用与外部连接](README.md)
