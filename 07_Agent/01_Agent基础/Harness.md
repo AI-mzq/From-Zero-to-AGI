@@ -27,6 +27,11 @@ Runtime（运行时）侧重调度、状态和执行；框架提供搭建系统�
 
 换更强的模型可能改善判断；补好 Harness，则能让模型拿到该有的信息、调用所需工具，并把结果接着用下去。
 
+## 参考文献
+
+1. Anthropic：[Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)，2025。直接讨论 Harness 如何借助环境准备、进度文件与检查机制支撑跨会话工作。
+2. OpenAI：[Agents SDK — Running agents](https://openai.github.io/openai-agents-python/running_agents/)。展示模型调用、工具执行、循环结束及运行状态处理，帮助对照 Harness 中的执行职责。
+
 ## 关联阅读
 
 [工具](工具.md) · [自主性](自主性.md) · [运行时与长任务执行](../08_运行时与长任务执行/README.md)

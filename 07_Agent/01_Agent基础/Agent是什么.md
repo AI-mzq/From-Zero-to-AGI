@@ -1,6 +1,6 @@
 # Agent 是什么
 
-Agent（智能体）是能够感知环境并采取行动的系统。[参考：AI 学习指南，第 2 章](https://www.london.ac.uk/sites/default/files/study-guides/artificial-intelligence.pdf#page=9)
+Agent（智能体）是能够感知环境并采取行动的系统。[参考：AIMA，第 2 章](https://aima.cs.berkeley.edu/4th-ed/pdfs/newchap02.pdf)
 
 在 LLM Agent 中，大语言模型参与选择行动，系统通过工具执行并获取反馈。**看当前情况，决定下一步，做完再看结果。**
 
@@ -27,6 +27,11 @@ Agent（智能体）是能够感知环境并采取行动的系统。[参考：AI
 一个窗口背后可以是单轮模型调用，也可以是工作流或 Agent。经典 AI 中的 Agent 也不必使用大语言模型。
 
 Agent 还需要知道什么时候结束：证据足够就交付，信息不足就说明缺口或询问，达到预算或权限边界就停下。一直循环不等于一直取得进展。
+
+## 参考文献
+
+1. Russell、Norvig：[Artificial Intelligence: A Modern Approach，第 2 章 Intelligent Agents](https://aima.cs.berkeley.edu/4th-ed/pdfs/newchap02.pdf)，§2.1。Agent 的经典定义及感知—行动关系。
+2. Yao 等：[ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)，2022。通过推理、行动与环境反馈交替推进任务的代表方法。
 
 ## 关联阅读
 

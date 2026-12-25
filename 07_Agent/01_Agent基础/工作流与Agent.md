@@ -26,6 +26,11 @@ Agent 搜索后发现两篇资料相互矛盾，可以决定追查原始出处�
 
 例如审核流程可以固定为“收集证据 → 人工审核 → 归档”，其中收集证据由 Agent 完成。选择哪种形式，应看任务的可预测性、检查方式与成本。
 
+## 参考文献
+
+1. Anthropic：[Building effective agents](https://www.anthropic.com/research/building-effective-agents)，2024。直接说明预设工作流与模型动态选择路径的架构区别，并介绍组合方式。
+2. OpenAI：[Agents SDK — Agent orchestration](https://openai.github.io/openai-agents-python/multi_agent/)。对照由模型决策与由代码编排两种方式，理解可预测性与灵活性的取舍。
+
 ## 关联阅读
 
 [Agent 是什么](Agent是什么.md) · [自主性](自主性.md) · [执行循环与任务规划](../02_执行循环与任务规划/README.md)
