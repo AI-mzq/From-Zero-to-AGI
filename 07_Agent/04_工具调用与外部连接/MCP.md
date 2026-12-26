@@ -2,7 +2,7 @@
 
 MCP（Model Context Protocol，模型上下文协议）是 AI 应用与外部服务交换上下文和能力的开放协议，采用 Host、Client、Server 架构。它约定连接与能力交换方式，不替代工具内部的业务实现。[参考：MCP Architecture](https://modelcontextprotocol.io/specification/2025-11-25/architecture)
 
-**把外部能力按共同的接口方式接进应用，怎么做事仍由各自实现。**
+**应用可以用同一套协议连接文档服务和本地程序，具体的查询或写入仍由各自的工具完成。**
 
 ## Host、Client 与 Server
 
@@ -36,7 +36,26 @@ Function Calling 关注模型如何表达调用；MCP 关注应用如何连接�
 
 ## 关联阅读
 
-- 区分 Server 可以提供的三类能力：[Tools、Resources与Prompts](Tools、Resources与Prompts.md)。
+- 区分 Server 可以提供的三类能力：[Tools、Resources 与 Prompts](Tools、Resources与Prompts.md)。
 - 区分连接协议与模型调用表达：[Function Calling](Function%20Calling.md)。
 
-[返回工具调用与外部连接](README.md)
+---
+
+**入门自检 · 报告真的保存了吗？**
+
+应用已连接 MCP Server，模型也生成了参数正确的写入请求。此时能告诉用户“报告已保存”吗？
+
+<details>
+<summary>查看判断依据</summary>
+
+还不能。连接成功说明应用能与服务通信，参数正确说明请求符合约定。要确认保存成功，还得查三件事：
+
+1. 应用有目标路径的写入权限吗？执行端实际收到了这次请求吗？
+2. 这次调用返回的是“写入成功”，还是仅仅“已接收”？如果请求超时，先查询文件状态，避免重复写入。
+3. 目标路径下的文件是否包含本次报告的内容？同名旧文件也可能早已存在。
+
+如果任务还要求核对引用，保存成功也只完成了其中一步。可以回看[工具结果与错误处理](工具结果与错误处理.md)中的三个检查层次。
+
+</details>
+
+[返回工具调用与外部连接](README.md) · [返回入门路线](../README.md#第一次阅读)
