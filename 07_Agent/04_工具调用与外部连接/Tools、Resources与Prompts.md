@@ -1,4 +1,4 @@
-# Tools、Resources与Prompts
+# Tools、Resources 与 Prompts
 
 Tools、Resources、Prompts 是 MCP Server 可以提供的三类常见能力：可调用的操作、可读取的上下文资源，以及可发现并带参数的提示模板。[参考：MCP Tools](https://modelcontextprotocol.io/specification/2025-11-25/server/tools)、[Resources](https://modelcontextprotocol.io/specification/2025-11-25/server/resources)、[Prompts](https://modelcontextprotocol.io/specification/2025-11-25/server/prompts)
 

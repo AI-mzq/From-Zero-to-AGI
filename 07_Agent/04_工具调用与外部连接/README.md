@@ -1,8 +1,8 @@
 # 工具调用与外部连接
 
-模型怎样从“提出一个操作”走到“外部系统实际执行”？本节先讲调用机制与结果，再看 MCP 如何接入能力，以及不同操作接口的适用范围。
+模型怎样从“提出一个操作”走到“外部系统实际执行”？本章先讲调用机制与结果，再看 MCP 如何接入能力，以及不同操作接口的适用范围。
 
-想理解概念，先读 [Function Calling](Function%20Calling.md)、[API 与 SDK](API与SDK.md) 和 [MCP](MCP.md)。需要开发时，再查工具描述、JSON Schema 与结果处理；网页和桌面任务按需进入浏览器自动化与 Computer Use。
+沿[入门路线](../README.md#第一次阅读)先读 [Function Calling](Function%20Calling.md) 和 [MCP](MCP.md)。想知道工具背后如何访问服务，再看 [API 与 SDK](API与SDK.md)。需要开发时，再查工具描述、JSON Schema 与结果处理；网页和桌面任务按需进入浏览器自动化与 Computer Use。
 
 ## 概念地图
 

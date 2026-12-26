@@ -1,4 +1,4 @@
-# API与SDK
+# API 与 SDK
 
 API（Application Programming Interface）是软件组件之间约定的交互接口；SDK（Software Development Kit）是用于特定平台或服务开发的一组工具和库，常会封装 API 调用。[参考：MDN — API](https://developer.mozilla.org/en-US/docs/Glossary/API)、[SDK](https://developer.mozilla.org/en-US/docs/Glossary/SDK)
 
@@ -17,7 +17,7 @@ API 不一定是网络接口，本地库的函数也可以提供 API。SDK 也�
 
 ## Agent 怎样使用它们
 
-Agent 通常不直接理解整份 SDK。开发者可以把一个适合任务的操作封装成工具，让模型看到清楚的名称、参数与返回约定，执行端再调用 API 或 SDK。
+模型选择工具时，通常只需要了解任务涉及的操作。开发者可以把一个适合任务的操作封装成工具，让模型看到清楚的名称、参数与返回约定，执行端再调用 API 或 SDK。
 
 SDK 不会自动补齐授权，也不会消除版本差异、限流或网络错误。需要查看它是否默认重试、怎样处理分页，以及返回的是最终结果还是异步任务标识。
 
